@@ -1,0 +1,2 @@
+# Initial Codex prompt
+Read AGENTS.md and every file in V2-DOCUMENTATION. Compare the uploaded-snapshot findings with this checkout. Execute phases 01–15 sequentially, implementing local approved scope, testing each gate and maintaining progress, decisions and changelog. Do not skip blockers or claim unverified success. Stop for owner approval before live database changes, remote pushes, preview deployment or production release. Start with phase 01 now.

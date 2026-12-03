@@ -1,0 +1,18 @@
+.about-opening, .about-story, .about-pillars, .about-snapshot { display: grid; gap: clamp(1.5rem, 4vw, 4rem); }
+.about-opening { align-items: center; padding-block: clamp(3rem, 7vw, 6rem); }
+.about-opening .page-intro { padding: 0; }
+.about-opening img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: center 30%; }
+.about-opening figcaption { padding: 1rem; border-left: 2px solid var(--accent); background: var(--surface); }
+.about-page :is(figcaption p, .page-section p, dd, li) { color: var(--muted); }
+.about-story p + p { margin-block-start: 1rem; }
+.about-page ul { padding-left: 1.25rem; }
+.about-page h3, .about-snapshot dt { color: var(--ink); font: 600 1.45rem/1.2 var(--display); margin-bottom: .6rem; }
+.about-timeline { max-width: 62ch; list-style: none; padding-left: 1rem; }
+.about-timeline li { position: relative; padding: 0 0 2rem 1.5rem; border-left: 1px solid var(--rule); }
+.about-timeline li::before { content: ''; position: absolute; left: -5px; top: .45rem; width: 9px; height: 9px; background: var(--accent); border-radius: 50%; }
+.about-snapshot dd { margin: 0; }
+@media (min-width: 740px) {
+  .about-opening, .about-story { grid-template-columns: 1.5fr 1fr; }
+  .about-pillars { grid-template-columns: repeat(3, 1fr); }
+  .about-snapshot { grid-template-columns: repeat(4, 1fr); }
+}

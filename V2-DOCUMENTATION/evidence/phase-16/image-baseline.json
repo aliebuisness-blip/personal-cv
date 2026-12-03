@@ -1,0 +1,78 @@
+{
+  "width": 1440,
+  "cards": 14,
+  "atRest": [
+    {
+      "cover": "2",
+      "startMs": 550,
+      "durationMs": 4
+    },
+    {
+      "cover": "0",
+      "startMs": 550,
+      "durationMs": 4
+    },
+    {
+      "cover": "1",
+      "startMs": 550,
+      "durationMs": 5
+    },
+    {
+      "cover": "3",
+      "startMs": 550,
+      "durationMs": 5
+    }
+  ],
+  "onScroll": [
+    {
+      "cover": "2",
+      "startMs": 550,
+      "durationMs": 4
+    },
+    {
+      "cover": "0",
+      "startMs": 550,
+      "durationMs": 4
+    },
+    {
+      "cover": "1",
+      "startMs": 550,
+      "durationMs": 5
+    },
+    {
+      "cover": "3",
+      "startMs": 550,
+      "durationMs": 5
+    },
+    {
+      "cover": "5",
+      "startMs": 1275,
+      "durationMs": 5
+    },
+    {
+      "cover": "7",
+      "startMs": 1275,
+      "durationMs": 5
+    },
+    {
+      "cover": "8",
+      "startMs": 1275,
+      "durationMs": 5
+    },
+    {
+      "cover": "9",
+      "startMs": 1275,
+      "durationMs": 5
+    },
+    {
+      "cover": "6",
+      "startMs": 1275,
+      "durationMs": 5
+    },
+    {
+      "cover": "10",
+      "startMs": 1275,
+      "durationMs": 5
+    }
+  ]
+}

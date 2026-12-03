@@ -1,0 +1,50 @@
+[
+  {
+    "path": "/",
+    "bytes": 440430,
+    "gzip": 131057,
+    "staticHead": true,
+    "refresh": true,
+    "clientNavigation": true
+  },
+  {
+    "path": "/work",
+    "bytes": 440395,
+    "gzip": 131144,
+    "staticHead": true,
+    "refresh": true,
+    "clientNavigation": true
+  },
+  {
+    "path": "/services",
+    "bytes": 438986,
+    "gzip": 130473,
+    "staticHead": true,
+    "refresh": true,
+    "clientNavigation": true
+  },
+  {
+    "path": "/about",
+    "bytes": 253917,
+    "gzip": 82164,
+    "staticHead": true,
+    "refresh": true,
+    "clientNavigation": true
+  },
+  {
+    "path": "/contact",
+    "bytes": 443362,
+    "gzip": 132621,
+    "staticHead": true,
+    "refresh": true,
+    "clientNavigation": true
+  },
+  {
+    "path": "/admin/add-project",
+    "bytes": 443777,
+    "gzip": 132011,
+    "staticHead": true,
+    "refresh": true,
+    "clientNavigation": true
+  }
+]

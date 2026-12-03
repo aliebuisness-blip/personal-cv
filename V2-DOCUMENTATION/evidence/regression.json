@@ -1,0 +1,57 @@
+[
+  {
+    "suite": "database/permissions",
+    "exitCode": 0,
+    "elapsedMs": 862
+  },
+  {
+    "suite": "browser/foundations",
+    "exitCode": 0,
+    "elapsedMs": 7484
+  },
+  {
+    "suite": "browser/home",
+    "exitCode": 0,
+    "elapsedMs": 8682
+  },
+  {
+    "suite": "browser/work",
+    "exitCode": 0,
+    "elapsedMs": 7052
+  },
+  {
+    "suite": "browser/services",
+    "exitCode": 0,
+    "elapsedMs": 3228
+  },
+  {
+    "suite": "browser/about",
+    "exitCode": 0,
+    "elapsedMs": 1835
+  },
+  {
+    "suite": "browser/contact",
+    "exitCode": 0,
+    "elapsedMs": 2383
+  },
+  {
+    "suite": "browser/admin",
+    "exitCode": 0,
+    "elapsedMs": 4161
+  },
+  {
+    "suite": "browser/motion",
+    "exitCode": 0,
+    "elapsedMs": 1909
+  },
+  {
+    "suite": "browser/mobile",
+    "exitCode": 0,
+    "elapsedMs": 43277
+  },
+  {
+    "suite": "browser/release-preview",
+    "exitCode": 0,
+    "elapsedMs": 6499
+  }
+]
