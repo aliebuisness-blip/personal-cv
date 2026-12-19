@@ -22,7 +22,6 @@ export default function Home() {
   const person = profile.data
   const name = person?.full_name?.trim() || 'Ali Abdullah'
   const [first, ...rest] = name.split(/\s+/)
-  const cv = safeHttpUrl(person?.cv_url)
   return <div className="home-v2">
     <div className="wrapper">
       <section className="home-opening" aria-label="Introduction">
@@ -33,8 +32,8 @@ export default function Home() {
           <p className="home-description">{person?.hero_description || 'I design interfaces and build websites and software, from the first sketch to the working product.'}</p>
           <div className="actions">
             <ButtonLink to="/work">Explore my work <ArrowRight size={17}/></ButtonLink>
-            <Link className="text-link" to="/contact">Let’s talk <ArrowUpRight size={16}/></Link>
-            {cv && <a className="text-link" href={cv} target="_blank" rel="noreferrer">View CV <Download size={15}/></a>}
+            <Link className="text-link" to="/contact">Let's talk <ArrowUpRight size={16}/></Link>
+            <a className="text-link" href="/Ali_Abdullah_CV.pdf" download="Ali_Abdullah_CV.pdf">Download CV <Download size={15}/></a>
           </div>
           {profile.status !== 'ready' && <StatusBlock status={profile.status} onRetry={profile.retry}
             message={profile.status === 'loading' ? 'Loading profile…' : 'Profile details are unavailable.'}/>}

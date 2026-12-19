@@ -15,8 +15,8 @@ const Contact = lazy(() => import('./pages/Contact'))
 const AddProject = lazy(() => import('./pages/AddProject'))
 
 function Brand() {
-  return <Link to="/" className="wordmark" aria-label="Ali Abdullah, home">
-    <span className="brand-glyph" aria-hidden="true"><i/><i/></span>Ali Abdullah<span className="brand-period" aria-hidden="true">.</span>
+  return <Link to="/" className="wordmark" aria-label="Aleion, home">
+    <img src="/branding/aleion-header-final.webp" alt="" aria-hidden="true" className="brand-logo" />
   </Link>
 }
 
